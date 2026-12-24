@@ -4,6 +4,8 @@
 
 **[打开就能玩](https://dboy1981.github.io/moonlight-mirrors/)**，电脑和手机都行，不用安装。
 
+[![引月](https://github.com/dboy1981/moonlight-mirrors/releases/latest/download/cover.webp)](https://dboy1981.github.io/moonlight-mirrors/)
+
 一共 24 座园子，分三更：初更推铜镜，二更碰一下转一面的转镜，三更有把月光分成两半的水晶。不限时，走错了可以一直撤销，卡住了有提示。走的步数越少，月亮越圆。
 
 | | 键盘 | 触屏 |
