@@ -1,0 +1,10 @@
+[
+  {
+    "files": ["assets/icon.svg"],
+    "name": "图标",
+    "author": "dboy1981",
+    "license": "CC0-1.0",
+    "source": "https://github.com/dboy1981/moonlight-mirrors",
+    "changes": "为这个游戏画的。其余的画面和声音都是代码生成的，没有文件"
+  }
+]
