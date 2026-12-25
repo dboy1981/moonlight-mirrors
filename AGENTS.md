@@ -37,7 +37,7 @@
 { "run": "const bot = await import('./tests/bot.js'); await bot.play()", "seconds": 240 }
 ```
 
-通关要好几分钟，不要写进 `tests/playtest.json`。
+通关要好几分钟，不要写进 `tests/playtest.json`，另写一个步骤文件，用 `wishplay playtest . --steps 步骤.json` 跑。
 
 它看 `window.__GAME__.state()` 里的 `rows` 算出怎么走，再真的按键。写 `bot.play({ by: 'swipe' })` 是滑手指，`by: 'tap'` 是点格子，`to: 5` 是只玩到第 5 关。试之前先照平常的步骤开始游戏。不要直接改游戏里的数，那样试不出操作有没有坏。
 
